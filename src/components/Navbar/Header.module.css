@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url(../../assests/background.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1200;
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(12px);
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 80px;
+  height: 70px;
+}
+
+.logo img {
+  height: 120px;
+  font-weight: bolder;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+  color: #fff;
+}
+
+.search {
+  display: flex;
+  gap: 12px;
+}
+
+.search button {
+  padding: 5px 10px;
+  border: 2px solid;
+  font-size: 10px;
+  font-weight: bold;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.search button:hover{
+    color: white;
+    background-color: dodgerblue;
+    transform: scale(1.1);
+    border: none;
+    transition: 0.3s ease;
+}
+
+
+.searchicon {
+  color: #fff;
+  margin-top: 7px;
+  font-size: 22px;
+}
+
+.navlink {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+  position: relative;
+  display: inline-block;
+}
+
+.navlink::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #6c63ff, #a855f7);
+  transition: width 0.3s ease;
+}
+
+.navlink:hover::after {
+  width: 100%;
+}
+
+.midtxt {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 145px;
+}
+
+.midtxt h1 {
+  color: #f3c68f;
+  font-size: 50px;
+  font-weight: bolder;
+}
+
+.midtxt p {
+  color: #b3b3b3;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.deals {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.deal1 {
+  padding: 20px 40px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+background: linear-gradient(135deg, rgba(31, 18, 16, 0.88), rgba(17, 10, 9, 0.92));
+backdrop-filter: blur(8px);
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.deal1 img {
+  height: 70px;
+  margin: auto;
+}
+
+.offer {
+  display: flex;
+  flex-direction: column;
+}
+
+ul li{
+    color: white;
+    font-weight: 400;
+    gap: 10px;
+    margin-top: 10px;
+    list-style-type: none 
+
+}
